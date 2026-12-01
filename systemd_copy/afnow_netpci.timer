@@ -1,0 +1,14 @@
+[Unit]
+Description="Run afnow_netpci.service once a day at 11.45"
+
+[Timer]
+OnCalendar=*-*-* 10:30:00
+Persistent=true
+Unit=afnow_netpci.service
+
+[Install]
+WantedBy=timers.target
+
+
+
+

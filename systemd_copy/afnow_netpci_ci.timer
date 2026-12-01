@@ -1,0 +1,14 @@
+[Unit]
+Description="Run afnow_netpci_ci.service every hour"
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+Unit=afnow_netpci_ci.service
+
+[Install]
+WantedBy=timers.target
+
+
+
+

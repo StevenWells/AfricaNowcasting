@@ -1,0 +1,8 @@
+[Unit]
+Description="Generate NetPCI predictions and  portal geotiffs"
+
+[Service]
+ExecStart=/home/stewells/AfricaNowcasting/rt_code/run_netpci.sh
+StandardOutput=file:/home/stewells/AfricaNowcasting/logs/afnow_netpci.output
+StandardError=file:/home/stewells/AfricaNowcasting/logs/afnow_netpci.error
+Type=oneshot
